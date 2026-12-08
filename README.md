@@ -10,7 +10,7 @@ Copy as usual, then press **⌃⌘V** to bring back anything you copied before: 
 - Pin items you want to keep, delete the ones you don't
 - Quick paste with **⌘1 – ⌘9**
 - Skips items that password managers mark as secret
-- Launch at login, menu bar only (no Dock icon)
+- Launch at login, lives in the menu bar with a Dock icon as well
 
 ## Build
 
