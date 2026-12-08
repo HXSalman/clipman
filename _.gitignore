@@ -1,0 +1,7 @@
+# Build output
+ClipMan.app/
+*.app/
+
+# macOS
+.DS_Store
+*.swp
